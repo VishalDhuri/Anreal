@@ -1,0 +1,162 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #1a1d29;
+  color: #fff;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  gap: 20px;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #e50914;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.category-page {
+  padding: 20px;
+}
+
+.page-header {
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.page-header p {
+  color: #a0a0a0;
+  font-size: 1.1rem;
+}
+
+/* Sports page specific styles */
+.live-events {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.live-banner {
+  background: linear-gradient(135deg, #2f3240 0%, #1a1d29 100%);
+  padding: 30px;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+}
+
+.live-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #e50914;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { opacity: 1; }
+}
+
+.live-banner h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.live-banner p {
+  color: #a0a0a0;
+  margin-bottom: 20px;
+}
+
+.watch-live-btn {
+  background: #e50914;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.watch-live-btn:hover {
+  background: #f40612;
+}
+
+/* Search page specific styles */
+.no-search-query,
+.no-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 50vh;
+  gap: 20px;
+  text-align: center;
+}
+
+.no-search-query i,
+.no-results i {
+  font-size: 3rem;
+  color: #a0a0a0;
+}
+
+.no-search-query h2,
+.no-results h2 {
+  font-size: 1.5rem;
+}
+
+.no-search-query p,
+.no-results p {
+  color: #a0a0a0;
+}
+
+/* Kids page specific styles */
+.kids-page .card-title {
+  color: #ff9e00;
+}
+
+.kids-page .row-title {
+  color: #ff9e00;
+}

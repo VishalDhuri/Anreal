@@ -1,0 +1,76 @@
+.content-row {
+  margin: 30px 0;
+  padding: 0 20px;
+}
+
+.row-title {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.row-container {
+  position: relative;
+}
+
+.row-content {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.row-content::-webkit-scrollbar {
+  display: none; /* Chrome, Safari and Opera */
+}
+
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: background 0.3s ease;
+}
+
+.scroll-btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.scroll-btn i {
+  color: white;
+  font-size: 16px;
+}
+
+.scroll-left {
+  left: -20px;
+}
+
+.scroll-right {
+  right: -20px;
+}
+
+@media (max-width: 768px) {
+  .content-row {
+    margin: 20px 0;
+    padding: 0 10px;
+  }
+  
+  .row-title {
+    font-size: 1.2rem;
+  }
+  
+  .scroll-btn {
+    display: none;
+  }
+}
